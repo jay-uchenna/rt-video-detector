@@ -8,3 +8,7 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 add_executable(rtvd src/main.cpp)
 target_compile_options(rtvd PRIVATE -Wall -Wextra -Wpedantic)
+
+enable_testing()
+add_test(NAME rtvd_runs COMMAND rtvd)
+set_tests_properties(rtvd_runs PROPERTIES PASS_REGULAR_EXPRESSION "^rtvd ")
