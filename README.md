@@ -3,9 +3,9 @@
 Real-time object detection on live video, written in C++ with GStreamer and ONNX Runtime.
 
 The program takes a video source (file, webcam, or RTSP camera), runs YOLOv8 on each
-frame, draws the detections, and writes the result to a file, a window, or an RTSP
-stream. It also reports how long each stage of the pipeline takes, so performance
-changes can be measured rather than guessed.
+frame, draws the detections, and writes the result to a file, a window, or a network
+stream (RTP, RTSP, HLS, or WebRTC to a browser). It also reports how long each stage
+of the pipeline takes, so performance changes can be measured rather than guessed.
 
 ## Why
 
@@ -41,7 +41,7 @@ released by hand.
 ## Planned features
 
 - File, webcam, and RTSP input
-- File, window, and RTSP output
+- File, window, RTP, RTSP, HLS, and WebRTC output
 - YOLOv8n detection via ONNX Runtime (CPU, with optional CUDA)
 - Per-stage timing, FPS, and end-to-end latency reporting
 - Frame-dropping for live sources
